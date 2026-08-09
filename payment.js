@@ -1,0 +1,1 @@
+function fixPayment() {return true; }
