@@ -9,8 +9,8 @@
 ## 📌 Curriculum Overview
 
 - [x] **Module 1.1 — Workspace & Staging Mastery (`git init`, `.gitignore`, `git add`)**
-- [ ] **Module 1.2 — Commit Hygiene & Diffs (`git commit`, `git diff`)**
-- [ ] **Module 1.3 — Branching & Isolation (`git switch -c`)**
+- [x] **Module 1.2 — Commit Hygiene & Diffs (`git commit`, `git diff`)**
+- [x] **Module 1.3 — Branching & Isolation (`git switch -c`)**
 - [ ] **Module 1.4 — Fast-Forward Merging (`git merge`)**
 - [ ] **Module 2.1 — Real Merge Conflict Resolution**
 - [ ] **Module 2.2 — Stashing Work-in-Progress (`git stash`)**
