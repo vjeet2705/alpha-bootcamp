@@ -10,3 +10,4 @@ if (user && user.id === 101 && user.name === 'Alex') {
     console.error('❌ FAIL: Invalid profile output');
     process.exit(1);
 }
+// trigger CI
