@@ -21,6 +21,17 @@
 
 ---
 
+## ☁️ Part 2: GitHub CLI, PR Workflows & CI/CD Mastery
+
+- [ ] **Module 4.1 — Installing & Authenticating GitHub CLI (`gh auth login`)**
+- [ ] **Module 4.2 & 4.3 — Creating Remote Repos & Upstream Pushing (`gh repo create`)**
+- [ ] **Module 5.1 & 5.2 — Creating & Reviewing Pull Requests (`gh pr create`, `gh pr diff`)**
+- [ ] **Module 5.3 — Merging PRs via CLI (`gh pr merge`)**
+- [ ] **Module 6.1 & 6.2 — Building Automated CI/CD Pipelines (`.github/workflows/ci.yml`)**
+- [ ] **Module 6.3 — Automated Status Checks & Gatekeeping**
+
+---
+
 ## 🛠 Active Spec & Plan Files
 - **Design Spec:** `docs/superpowers/specs/2026-08-09-git-mastery-lab-design.md`
 - **Implementation Plan:** `docs/superpowers/plans/2026-08-09-git-mastery-lab.md`
