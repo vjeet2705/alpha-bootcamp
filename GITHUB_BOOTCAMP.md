@@ -17,7 +17,7 @@
 - [x] **Module 2.3 & 2.4 — Rebasing vs Merging & History Visualization**
 - [x] **Module 2.5 — Undoing Changes Safely (`git restore`, `git reset`, `git revert`)**
 - [x] **Module 3.1 — Interactive Rebase (`git rebase -i`)**
-- [ ] **Module 3.2 & 3.3 — Cherry-Picking & Reflog Recovery (`git reflog`)**
+- [x] **Module 3.2 & 3.3 — Cherry-Picking & Reflog Recovery (`git reflog`)**
 
 ---
 
