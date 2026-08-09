@@ -2,7 +2,7 @@
 
 > **Session Title:** GitHub Bootcamp
 > **Workspace:** `/Users/vjeet/AI_Projects/Alpha`
-> **Current Status:** Part 2 In Progress (Module 4.1 Complete / Ready for Module 4.2 & 4.3)
+> **Current Status:** Part 2 In Progress (Modules 4.1-4.3 Complete / Ready for Module 5.1 & 5.2)
 
 ---
 
@@ -24,7 +24,7 @@
 ## ☁️ Part 2: GitHub CLI, PR Workflows & CI/CD Mastery
 
 - [x] **Module 4.1 — Installing & Authenticating GitHub CLI (`gh auth login`)**
-- [ ] **Module 4.2 & 4.3 — Creating Remote Repos & Upstream Pushing (`gh repo create`)**
+- [x] **Module 4.2 & 4.3 — Creating Remote Repos & Upstream Pushing (`gh repo create`)**
 - [ ] **Module 5.1 & 5.2 — Creating & Reviewing Pull Requests (`gh pr create`, `gh pr diff`)**
 - [ ] **Module 5.3 — Merging PRs via CLI (`gh pr merge`)**
 - [ ] **Module 6.1 & 6.2 — Building Automated CI/CD Pipelines (`.github/workflows/ci.yml`)**
