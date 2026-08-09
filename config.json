@@ -1,5 +1,5 @@
 {
   "appName": "AlphaApp",
-  "theme": "system-default",
+  "theme": "dark",
   "port": 3000
 }
