@@ -1,2 +1,2 @@
-function getUserProfile(userID) {return {id: userID, name: 'AlexL, role: 'Developer'};}
-module.exports = {getUserProfile };
+function getUserProfile(userId) { return { id: userId, name: 'Alex', role: 'Developer' }; }
+module.exports = { getUserProfile };
